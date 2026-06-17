@@ -41,6 +41,8 @@ If you are modifying the schematic and need to regenerate the procedural compone
    ```
 3. Open `Nixie_Watch.kicad_sch` in KiCad. The new components (HV Boost, RTC, Lamps, and Net Labels) will be added to the schematic. You can then arrange them as needed.
 
+THIS IS STILL WORK IN PROGRESS,
+
 ## License
 
 *(Add your chosen license here)*
